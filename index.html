@@ -58,16 +58,16 @@
   </style>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <main class="page">
+<body class="m-0 min-w-80 bg-surface font-sans text-body text-on-surface">
+  <main class="mx-auto w-[calc(100%_-_24px)] max-w-[760px] py-8 pb-12 sm:w-[calc(100%_-_32px)] sm:py-12 sm:pb-16">
     <header class="mb-8 rounded-xl bg-primary px-6 py-6 text-on-primary shadow-level-1 sm:px-8 sm:py-8">
       <p class="mb-2 text-label uppercase text-primary-container">Личные финансы</p>
       <h1 class="mb-2 text-headline">Учёт расходов</h1>
       <p class="mb-0 text-body text-primary-container">Записывайте траты и следите за итогом месяца.</p>
     </header>
 
-    <section class="card" aria-labelledby="form-title">
-      <h2 id="form-title">Новая трата</h2>
+    <section class="rounded-xl border border-outline bg-surface p-4 text-on-surface shadow-level-1 sm:p-8" aria-labelledby="form-title">
+      <h2 class="mb-6 text-title font-medium" id="form-title">Новая трата</h2>
 
       <form id="expense-form" novalidate>
         <div class="form-grid">
@@ -104,22 +104,22 @@
       </form>
     </section>
 
-    <section class="expenses" aria-labelledby="expenses-title">
-      <div class="summary">
+    <section class="mt-8" aria-labelledby="expenses-title">
+      <div class="flex items-center justify-between rounded-lg border border-outline bg-surface-container px-6 py-6 text-on-surface shadow-level-1">
         <div>
-          <p class="summary__label" id="month-label">Итог за месяц</p>
-          <p class="summary__value" id="month-total">0 ₸</p>
+          <p class="mb-1 text-label font-medium tracking-normal text-on-surface-variant" id="month-label">Итог за месяц</p>
+          <p class="mb-0 text-headline font-extrabold" id="month-total">0 ₸</p>
         </div>
-        <div class="summary__icon" aria-hidden="true">₸</div>
+        <div class="grid size-12 place-items-center rounded-full bg-primary text-title font-extrabold text-on-primary sm:size-14" aria-hidden="true">₸</div>
       </div>
 
-      <div class="list-header">
-        <h2 id="expenses-title">Траты</h2>
-        <span id="expense-count">0 записей</span>
+      <div class="mb-4 mt-8 flex items-baseline justify-between">
+        <h2 class="mb-0 text-title font-medium" id="expenses-title">Траты</h2>
+        <span class="text-label font-medium tracking-normal text-on-surface-variant" id="expense-count">0 записей</span>
       </div>
 
-      <p class="empty-state" id="empty-state">Пока трат нет. Добавьте первую.</p>
-      <ul class="expense-list" id="expense-list" aria-live="polite"></ul>
+      <p class="m-0 rounded-lg border border-dashed border-outline px-6 py-8 text-center text-body text-on-surface-variant" id="empty-state">Пока трат нет. Добавьте первую.</p>
+      <ul class="m-0 grid list-none gap-2 p-0" id="expense-list" aria-live="polite"></ul>
     </section>
   </main>
 

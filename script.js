@@ -104,18 +104,18 @@
 
     expenses.forEach(function (expense) {
       const item = document.createElement("li");
-      item.className = "expense-item";
+      item.className = "grid grid-cols-[1fr_auto] gap-x-4 gap-y-2 rounded-lg border border-outline bg-surface p-4 text-on-surface sm:px-6";
 
       const category = document.createElement("p");
-      category.className = "expense-item__category";
+      category.className = "m-0 font-extrabold";
       category.textContent = expense.category;
 
       const amount = document.createElement("p");
-      amount.className = "expense-item__amount";
+      amount.className = "col-start-2 row-span-2 row-start-1 m-0 self-center whitespace-nowrap text-title font-extrabold";
       amount.textContent = formatMoney(expense.amount);
 
       const details = document.createElement("p");
-      details.className = "expense-item__details";
+      details.className = "m-0 [overflow-wrap:anywhere] text-label font-medium tracking-normal text-on-surface-variant";
       details.textContent = formatDate(expense.date) + (expense.comment ? " · " + expense.comment : "");
 
       item.append(category, amount, details);
