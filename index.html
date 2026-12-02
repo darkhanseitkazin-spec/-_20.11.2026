@@ -6,16 +6,64 @@
   <title>Учёт расходов</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <style type="text/tailwindcss">
-    @theme { }
+    @theme {
+      --color-primary: #7c203a;
+      --color-on-primary: #ffffff;
+      --color-primary-container: #ffd9e1;
+      --color-on-primary-container: #3f0016;
+      --color-surface: #fff8f8;
+      --color-surface-container: #f5e8eb;
+      --color-on-surface: #211a1c;
+      --color-on-surface-variant: #514347;
+      --color-outline: #857377;
+      --color-error: #ba1a1a;
+      --color-on-error: #ffffff;
+
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+      --text-display: clamp(2.75rem, 10vw, 3.5625rem);
+      --text-display--line-height: 1.12;
+      --text-display--letter-spacing: -0.025em;
+      --text-display--font-weight: 400;
+      --text-headline: clamp(2rem, 7vw, 3.25rem);
+      --text-headline--line-height: 1.05;
+      --text-headline--letter-spacing: -0.04em;
+      --text-headline--font-weight: 700;
+      --text-title: 1.375rem;
+      --text-title--line-height: 1.27;
+      --text-title--letter-spacing: 0;
+      --text-title--font-weight: 500;
+      --text-body: 1rem;
+      --text-body--line-height: 1.5;
+      --text-body--letter-spacing: 0.01em;
+      --text-body--font-weight: 400;
+      --text-label: 0.78rem;
+      --text-label--line-height: 1.45;
+      --text-label--letter-spacing: 0.12em;
+      --text-label--font-weight: 800;
+
+      --radius-xs: 4px;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 28px;
+
+      --shadow-level-0: none;
+      --shadow-level-1: 0 1px 2px rgba(63, 0, 22, 0.3), 0 1px 3px 1px rgba(63, 0, 22, 0.15);
+      --shadow-level-2: 0 1px 2px rgba(63, 0, 22, 0.3), 0 2px 6px 2px rgba(63, 0, 22, 0.15);
+      --shadow-level-3: 0 1px 3px rgba(63, 0, 22, 0.3), 0 4px 8px 3px rgba(63, 0, 22, 0.15);
+      --shadow-level-4: 0 2px 3px rgba(63, 0, 22, 0.3), 0 6px 10px 4px rgba(63, 0, 22, 0.15);
+      --shadow-level-5: 0 4px 4px rgba(63, 0, 22, 0.3), 0 8px 12px 6px rgba(63, 0, 22, 0.15);
+    }
   </style>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="page">
-    <header class="page__header">
-      <p class="eyebrow">Личные финансы</p>
-      <h1>Учёт расходов</h1>
-      <p class="subtitle">Записывайте траты и следите за итогом месяца.</p>
+    <header class="mb-8 rounded-xl bg-primary px-6 py-6 text-on-primary shadow-level-1 sm:px-8 sm:py-8">
+      <p class="mb-2 text-label uppercase text-primary-container">Личные финансы</p>
+      <h1 class="mb-2 text-headline">Учёт расходов</h1>
+      <p class="mb-0 text-body text-primary-container">Записывайте траты и следите за итогом месяца.</p>
     </header>
 
     <section class="card" aria-labelledby="form-title">
